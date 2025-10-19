@@ -1,0 +1,124 @@
+:root {
+    --cor-fundo: #f4f4f4;
+    --cor-texto: #333;
+    --cor-header: #007bff;
+    --cor-header-texto: white;
+    --cor-contador: #28a745;
+    --cor-botao-incrementar: #28a745;
+    --cor-botao-incrementar-hover: #1e7e34;
+    --cor-botao-decrementar: #dc3545;
+    --cor-botao-decrementar-hover: #c82333;
+    --cor-botao-resetar: #ffc107;
+    --cor-botao-resetar-hover: #e0a800;
+    --cor-erro-fundo: #007bff;
+    --cor-erro-texto: #FFFFFF;
+    --cor-footer-texto: #777;
+    --cor-bordo: #ccc;
+}
+
+body{
+    background-color: #e6d5d5;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+}
+main{
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+
+}
+main, header, footer{
+    width: 800px;
+}
+*{
+    margin: 0;
+}
+header{
+
+    background-color: #007bff;
+    color: white;
+    text-align: center;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.botoes-controle{
+    align-items: center;
+    display: flex;
+    flex-direction:column;
+    justify-content: center;
+    gap: 5px;
+}
+#incrementar-btn{
+    color: white;
+    background-color:#28a745;
+    border-radius: 3px;
+    height: 30px;
+    border-color: #28a745;
+    border: none;
+    cursor: pointer;
+    
+}
+#decrementar-btn{
+    color: #FFFFFF;
+    background-color:#dc3545;
+    border-radius: 3px;
+    height: 30px;
+    border-color: #dc3545;
+    border: none;
+    cursor: pointer;
+}
+#resetar-btn{
+    color:black;
+    background-color:#ffc107;
+    border-radius: 3px;
+    height: 30px;
+    border-color: #ffc107;
+    border: none;
+    cursor: pointer;
+}
+section{
+    margin-top: 20px;
+    background-color: #FFFFFF;
+    width: 40%;
+    height: 60%;
+    border-radius: 5px;
+    display: flex;
+    gap: 40px;
+    flex-direction: column;
+    align-items: center;
+    padding: 24px;
+}
+#valor-contador{
+    color: #1e7e34;
+    text-align: center;
+    font-size: 40px;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+}
+footer{
+    color:#777;
+    text-align: center;
+    margin: 20px;
+}
+#erro-mensagem{
+    background-color: #007bff;
+    width: 280px;
+    height: 30px;
+    padding-left: 10px;
+}
+.jojo{
+    display: flex;
+    gap: 10px;
+}
+
+
+
+
+
+@media (max-width: 30rem) { /* 480px */
+    .botoes-controle button {        
+        margin: 5px; 
+    }
+}
